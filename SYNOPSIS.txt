@@ -1,0 +1,162 @@
+═════════════════════════════════════════════════════════════════════════
+                        SYNOPSIS
+═════════════════════════════════════════════════════════════════════════
+
+Project ID: PLS-2026-001
+
+Student Name: _________________________
+
+University Roll Number: _________________________
+
+Section: _________________________
+
+
+═════════════════════════════════════════════════════════════════════════
+PROBLEM DESCRIPTION
+═════════════════════════════════════════════════════════════════════════
+
+The Parking Lot Management System is designed to efficiently manage vehicle 
+parking in organized facilities. With the exponential increase in vehicular 
+traffic in urban areas, manual parking management has become inefficient and 
+error-prone. This system automates slot allocation, vehicle tracking, and 
+billing operations.
+
+In real-life scenarios, parking lot operators face challenges like manual 
+slot tracking, difficulty in locating parked vehicles, and inaccurate billing 
+calculations. This application addresses these issues by providing automated 
+slot management, quick vehicle search functionality, real-time slot 
+availability display, and accurate hourly-based billing. The system records 
+vehicle details (registration number, vehicle type, entry time) and generates 
+comprehensive parking reports for analysis. This improves operational 
+efficiency, reduces administrative overhead, and enhances customer experience 
+through faster entry/exit processes and transparent billing mechanisms.
+
+═════════════════════════════════════════════════════════════════════════
+STEPS OF IMPLEMENTATION
+═════════════════════════════════════════════════════════════════════════
+
+1. System Design Phase
+   - Define data structures for vehicles and parking slots
+   - Plan database structure using file-based storage
+   - Design user interface menu system
+
+2. Core Module Development
+   - Implement slot management system
+   - Develop vehicle entry/exit functions
+   - Create billing calculation engine
+
+3. Feature Integration
+   - Integrate vehicle search functionality
+   - Implement report generation
+   - Add available slot display feature
+
+4. Testing & Validation
+   - Unit testing of individual modules
+   - System integration testing
+   - Data persistence validation
+
+5. Documentation & Deployment
+   - Complete code documentation
+   - User manual preparation
+   - Final compilation and testing
+
+
+═════════════════════════════════════════════════════════════════════════
+PROPOSED MODULES
+═════════════════════════════════════════════════════════════════════════
+
+1. SLOT MANAGEMENT MODULE
+   Handles allocation and deallocation of parking slots. Maintains slot 
+   status (occupied/available), vehicle assignment, and slot inquiries.
+   
+2. VEHICLE MANAGEMENT MODULE
+   Manages vehicle entry and exit operations. Stores vehicle details 
+   including registration number, vehicle type, entry time, and exit time.
+   
+3. BILLING MODULE
+   Calculates parking charges based on hourly rates and duration of stay. 
+   Generates bills at the time of vehicle exit with detailed breakdown.
+   
+4. SEARCH & DISPLAY MODULE
+   Provides vehicle search functionality using registration number. Displays 
+   available slots, occupied slots, and parking status information.
+   
+5. REPORTING MODULE
+   Generates parking reports including daily revenue, vehicle count, slot 
+   utilization, and parking statistics for management analysis.
+   
+6. FILE MANAGEMENT MODULE
+   Handles persistent data storage using files. Manages reading/writing 
+   vehicle records and parking reports to disk storage.
+
+
+═════════════════════════════════════════════════════════════════════════
+REQUIRED TOPICS FROM THE SUBJECT
+═════════════════════════════════════════════════════════════════════════
+
+• ARRAYS & STRUCTURES
+  Arrays are used to store multiple parking slots and vehicle records. 
+  Structures encapsulate related data (vehicle details, slot information) 
+  enabling organized data management and easier manipulation of complex data.
+
+• POINTERS & DYNAMIC MEMORY
+  Pointers facilitate dynamic allocation of vehicle records and slot data 
+  structures. They enable efficient memory management and allow creation of 
+  flexible data structures that can grow or shrink based on operational needs.
+
+• FILE HANDLING
+  Files are essential for persistent storage of vehicle records and parking 
+  data. File operations (create, read, write, update) maintain data across 
+  program sessions and enable generation of parking reports and logs.
+
+• FUNCTIONS & MODULARITY
+  Functions organize code into independent modules for slot management, 
+  billing, search, and reporting. This modularity improves code readability, 
+  reusability, and maintainability across the application.
+
+• STRING HANDLING
+  Strings store vehicle registration numbers, owner names, and other text 
+  data. String operations enable searching, comparing, and displaying vehicle 
+  information throughout the parking management system.
+
+• CONDITIONAL LOGIC & LOOPS
+  Decision structures handle slot availability checks and billing conditions. 
+  Loops facilitate processing multiple vehicles, searching records, and 
+  generating comprehensive parking reports efficiently.
+
+
+═════════════════════════════════════════════════════════════════════════
+PLATFORM REQUIRED
+═════════════════════════════════════════════════════════════════════════
+
+• Visual Studio Code / Code::Blocks / Turbo C / Microsoft Visual Studio
+• GCC Compiler (for Windows: MinGW or use Visual Studio)
+• Windows Operating System
+• Minimum 2GB RAM
+• 100MB free disk space
+
+
+═════════════════════════════════════════════════════════════════════════
+BOOKS AND LINK SOURCES
+═════════════════════════════════════════════════════════════════════════
+
+1. C Programming Language - Dennis M. Ritchie & Brian W. Kernighan
+   (Classic reference for C programming fundamentals and file handling)
+
+2. "Let Us C" - Yashavant Kanetkar
+   (Comprehensive coverage of structures, pointers, and file management 
+    in C programming)
+
+3. GeeksforGeeks C Programming Tutorial
+   https://www.geeksforgeeks.org/c-programming-language/
+   (Practical examples of arrays, structures, pointers, and file handling)
+
+4. C File Handling & Data Structures Documentation
+   https://www.tutorialspoint.com/cprogramming/
+   (In-depth tutorials on file operations and data structure implementation)
+
+5. Stack Overflow C Tag Resources
+   https://stackoverflow.com/questions/tagged/c
+   (Community solutions for practical C programming challenges and best practices)
+
+═════════════════════════════════════════════════════════════════════════
